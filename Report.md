@@ -1,0 +1,13 @@
+#The Parts
+
+- Adafruit 16x2 Character Display LCD Shield (https://www.adafruit.com/product/772) 
+- Chronodot RTC Module v2.1 (https://www.adafruit.com/products/255)
+- 2x Square Force-Sensitive Resistors (https://www.adafruit.com/products/1075) 
+- 8 Ohm Thin Plastic Speaker (https://www.adafruit.com/products/1891)
+- 4 Tactile Push Buttons (https://www.adafruit.com/products/367)
+- 6 Inch Breadboard
+- A 3x2 ft section of Memory foam Mattress Pad
+- A Pillowcase
+- Pair of Shoe Inserts
+
+For this project I had originally wanted to use as few parts as possible in the mat to lessen the chance that someone could break something by standing on it accidentally in the wrong place. However it seemed like a waste of such an accurate real time clock module to have it simply display only the hour and minute. Therefore I wanted something with more that 4 digits of display so I used my Adafruit 16x2 Character Display LCD Shield which meant I needed a breadboard to access the rest of the Arduino.
